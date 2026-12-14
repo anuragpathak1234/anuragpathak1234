@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DigitLens · Handwriting lab</title>
+<style>
+/* STYLE */
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#demo" aria-label="DigitLens">
+    <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+      <rect width="32" height="32" rx="9" fill="#112d36"/>
+      <path d="M7 7h5v5H7zm7 0h5v5h-5zm7 0h5v5h-5zm-14 7h5v5H7zm7 0h5v5h-5zm0 7h5v5h-5zm7-7h5v5h-5z" fill="#88f3c5"/>
+    </svg>
+    DigitLens
+  </a>
+  <nav><a href="#results">Results</a><a href="#method">Method</a></nav>
+</header>
+<main id="demo">
+  <h1>Can a 5 turn into a 9?</h1>
+  <p class="intro">Move the first digit one pixel right. Then switch on alignment to see what changes.</p>
+  <div class="workspace">
+    <section class="card editor" aria-label="Digit input">
+      <div class="segment" id="modes">
+        <button id="sample" aria-pressed="true">Test images</button>
+        <button id="draw" aria-pressed="false">Draw your own</button>
+      </div>
+      <div class="drawing">
+        <canvas id="grid" width="400" height="400" role="img" aria-label="Digit input"></canvas>
+        <span id="prompt" hidden>Draw a digit here</span>
+      </div>
+      <div id="pager" class="row">
+        <button id="prev" aria-label="Previous test image">‹</button>
+        <span id="number"></span>
+        <button id="next" aria-label="Next test image">›</button>
+      </div>
+      <div id="tools" class="row" hidden>
+        <button id="undo">Undo</button>
+        <span>Use the full height</span>
+        <button id="clear">Clear</button>
+      </div>
+      <div class="segment move" aria-label="Horizontal offset">
+        <button data-dx="-1" aria-pressed="false">← Left</button>
+        <button data-dx="0" aria-pressed="true">Center</button>
+        <button data-dx="1" aria-pressed="false">Right →</button>
+      </div>
+    </section>
+    <section class="card readings" aria-label="Model output">
+      <div class="row heading"><span class="label">Prediction</span>
+        <label class="switch"><input type="checkbox" id="align"><span></span>Alignment</label>
+      </div>
+      <div class="prediction" role="status">
+        <strong id="guess"></strong>
+        <div><b id="status"></b><p id="vote"></p></div>
+      </div>
+      <div class="row"><h2>Closest training images</h2><span class="mono">k = 5</span></div>
+      <div id="neighbors"></div>
+      <p class="caption">Each image gets one vote. Smaller distances mean closer matches.</p>
+      <div class="actions">
+        <button id="error">Find a mistake</button>
+        <button id="reset">Reset example</button>
+      </div>
+    </section>
+  </div>
+  <section class="card results" id="results">
+    <div class="row"><h2>Accuracy across 360 test images</h2><span class="mono">k = 5</span></div>
+    <div class="legend"><span>Plain</span><span>With alignment</span></div>
+    <div id="bars"></div>
+    <p class="caption">Each row uses the same 360 images. Your drawings are excluded from these scores.</p>
+  </section>
+  <section id="method">
+    <h2>How it works</h2>
+    <p>Each digit is an 8 × 8 grid. The classifier compares its 64 ink values with each of 1,437 training images. It squares the differences and adds them up. The five closest images vote. The most frequent digit wins, with ties going to the smaller digit.</p>
+    <p>With alignment on, the classifier also tries moving the input one column in either direction. It keeps the smallest distance for each training image. The same image can only vote once.</p>
+    <p>Try a mistake. Even five matching votes can be wrong. The test set contains scanned digits, so the results may differ for drawings on your screen. Everything runs locally.</p>
+  </section>
+</main>
+<footer>
+  <span>DigitLens · Anurag Pathak</span>
+  <span>Adapted from <a href="https://doi.org/10.24432/C50P49">UCI Optical Recognition of Handwritten Digits</a> by E. Alpaydin &amp; C. Kaynak (1998) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+</footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+/* MODEL */
+/* APP */
+</script>
+</body>
+</html>
