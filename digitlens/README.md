@@ -2,16 +2,16 @@
 
 **Why does a handwritten 5 become a 9 when it moves one pixel?** DigitLens shows which five training images voted for each prediction. It also tests a simple way to handle digits that are slightly off-center.
 
-[Download the offline demo](https://github.com/anuragpathak1234/anuragpathak1234/raw/refs/heads/main/digitlens/DigitLens.html) · [Open in Google Colab](https://colab.research.google.com/github/anuragpathak1234/anuragpathak1234/blob/main/digitlens/walkthrough.ipynb) · [View the notebook on GitHub](walkthrough.ipynb)
+[Try the live demo](https://anuragpathak1234.github.io/digitlens/) · [Download the offline demo](https://github.com/anuragpathak1234/anuragpathak1234/raw/refs/heads/main/digitlens/DigitLens.html) · [Open in Google Colab](https://colab.research.google.com/github/anuragpathak1234/anuragpathak1234/blob/main/digitlens/walkthrough.ipynb) · [View the notebook on GitHub](walkthrough.ipynb)
 
 ![On the first test image the prediction changes from 5 to 9 after a shift to the right, and returns to 5 with alignment.](experiment.svg)
 
 ## Try it in a minute
 
-Open the downloaded `DigitLens.html` in a browser. It includes the data and all the code it needs. Drawings stay on your device.
+Open the [live drawing demo](https://anuragpathak1234.github.io/digitlens/) or the downloaded `DigitLens.html` in a browser. It includes the data and all the code it needs. Drawings stay on your device.
 
 1. Start on image 1. All five neighbors vote for **5**.
-2. Select **Right →**. Four of the five closest examples now show a **9**.
+2. Select **Right**. Four of the five closest examples now show a **9**.
 3. Turn on **Alignment**. The same input gets five votes for **5** again.
 4. Select **Reset example**, then **Find a mistake**. On image 37, three votes for 8 outnumber two votes for the true label, 6. Alignment still misses it.
 
