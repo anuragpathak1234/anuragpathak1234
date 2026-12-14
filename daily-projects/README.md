@@ -1,0 +1,11 @@
+# Daily projects
+
+Small, runnable projects for learning programming and machine learning. Each entry links to the code, an example and a way to check the result. These are AI-assisted study projects. The exercises are designed for hands-on practice.
+
+| Date | Project | What it explores |
+| --- | --- | --- |
+| 2026-12-14 | [CampusRoute](https://github.com/anuragpathak1234/2D-ARRAY) | Compare the costs of three routes with Dijkstra’s algorithm in C++. |
+
+## First experiment
+
+Open [CampusRoute in Colab](https://colab.research.google.com/github/anuragpathak1234/2D-ARRAY/blob/main/campusroute/try_it.ipynb). Run both cells, clear the crowd, and run the second cell again. Explain why the cheapest path changes even though the distance between the start and goal stays the same.
