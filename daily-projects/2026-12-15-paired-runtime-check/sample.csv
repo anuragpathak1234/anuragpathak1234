@@ -1,0 +1,17 @@
+case_id,version,elapsed
+tiny,before,12 ms
+tiny,after,8000 us
+sorted,before,0.015 s
+sorted,after,12MS
+reversed, Before ,10ms
+random,before,21 ms
+repeated,before,30 ms
+repeated,after,0.050s
+random,after,21000 us
+reversed,after,8.5 ms
+tiny,after,0.008 s
+sparse,before,3ms
+sparse,after,timeout
+mixed,before,13 ms
+mixed,before,16 ms
+mixed,after,7ms

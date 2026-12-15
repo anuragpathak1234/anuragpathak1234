@@ -4,6 +4,7 @@ Small, runnable projects for learning programming and machine learning. Each ent
 
 | Date | Project | What it explores |
 | --- | --- | --- |
+| 2026-12-15 | [Paired Runtime Check](./2026-12-15-paired-runtime-check/) | Compare two code versions on matching inputs using Python, CSV cleaning and the median of paired differences. |
 | 2026-12-14 | [CampusRoute](https://github.com/anuragpathak1234/2D-ARRAY) | Compare the costs of three routes with Dijkstra’s algorithm in C++. |
 
 ## First experiment
