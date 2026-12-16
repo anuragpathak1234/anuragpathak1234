@@ -1,0 +1,8 @@
+# Start  End    Reason (optional)
+13:30 14:00 Lab maintenance
+10:15 11:15 Database lecture
+15:45 17:30 Project demo
+10:45 11:45 Networks lab
+08:30 09:30 Room setup
+12:45 13:30 Lunch
+11:00 11:10 Equipment check
