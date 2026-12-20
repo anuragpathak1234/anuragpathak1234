@@ -1,0 +1,19 @@
+team,message
+network,WiFi disconnects every minute
+network,No internet in the lab
+network,Ethernet cable is unplugged
+network,Campus Wi-Fi won't connect
+network,Internet connection keeps dropping
+network,Network is slow on desktop
+printing,Printer is out of paper
+printing,Print queue is stuck
+printing,Paper jam in the printer
+printing,Printer cartridge needs ink
+printing,Print job keeps failing
+printing,Blank pages after printing
+software,Python package is missing
+software,Compiler shows a syntax error
+software,Editor crashes on startup
+software,Install the Java compiler
+software,Python script keeps crashing
+software,Missing library after install
