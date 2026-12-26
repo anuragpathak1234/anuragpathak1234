@@ -4,6 +4,7 @@ Small, runnable projects for learning programming and machine learning. Each ent
 
 | Date | Project | What it explores |
 | --- | --- | --- |
+| 2026-12-26 | [Study Cache Replay](./2026-12-26-study-cache-replay/) | Compare page loads for a study app using FIFO and LRU caches with Java’s LinkedHashMap. |
 | 2026-12-21 | [Revision Search](./2026-12-21-revision-search/) | Find relevant passages in Markdown notes using TF-IDF and cosine similarity in Python. |
 | 2026-12-20 | [Lab Ticket Router](./2026-12-20-lab-ticket-router/) | Route lab issues to support teams with multinomial Naive Bayes in Python and compare against a one-team baseline. |
 | 2026-12-16 | [Lab Slot Finder](./2026-12-16-lab-slot-finder/) | Find shared lab time around classes and room bookings by sorting and merging intervals in Java. |
